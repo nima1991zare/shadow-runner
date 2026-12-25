@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "shadow-runner"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/shadow-runner"
+url: "https://nimabuild.podu.dev/"
+abstract: "A cross-platform 3D game of light, movement, and survival. - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - shadow-runner
