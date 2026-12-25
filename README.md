@@ -74,3 +74,14 @@ Run `npm run build`, host `dist`, and install it from Microsoft Edge as a PWA. F
 - **Built with:** Three.js (JS), Capacitor, Node tooling. 
 - **Run:** `npm install` then the dev script in `package.json`; build PWA/APK via Capacitor.
 - **Change:** `src/` (game + Three.js). **Do NOT touch:** `node_modules/`, `dist/`, `android/*/build/`.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
